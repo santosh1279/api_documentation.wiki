@@ -16,7 +16,7 @@ Stripe API support types of authentication:
 
 - brearer token...
 give an example of how it may look like:
--Authorization: Bearer <copy-paste API Key here>
+-Authorization: Bearer sk_test_51OKGs6SGC12x9cSuNHPvzZTEnmmYQqLOg1VpSPhDhV9GQoRnJ8zBx73MMUA3uWxmzK4HoCSJS87s30CSN622orQl00l1XSlE6m
 
 ##Request and Responses of the Stripe API
 What are the requests you can use...
