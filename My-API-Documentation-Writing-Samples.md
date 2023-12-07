@@ -28,9 +28,23 @@ With the API, you can do the following:
 - Check the balance on the credit card
 - 
 
+###Balance
+You can use the balance request to find out what amount is available on the credit card.
+
+# Method
+GET Operation is the possible only for this request.
+End-point for this operation: {{baseUrl}}/v1/balance
+
+Response  
+Responses will return standard code.
+
+Response Code: 200 OK
+
+Response:
+{ "object": "balance", "available": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ], "livemode": false, "pending": [ { "amount": 0, "currency": "inr", "source_types": { "card": 0 } } ] }
 
 
-
-
+###Parameter:
+parameter1 - this is when you should use it; parameter type optional/madatory
 
 
